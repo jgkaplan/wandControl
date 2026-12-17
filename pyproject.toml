@@ -8,9 +8,6 @@ dependencies = [
     "textual-dev>=1.8.0",
     "textual>=8.2.8",
     "wandpy",
-    "govee-python>=1.0.2",
-    "pygame>=2.6.1",
-    "matplotlib>=3.11.2",
     "qdollar>=0.0.2",
 ]
 
