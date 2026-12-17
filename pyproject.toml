@@ -1,0 +1,21 @@
+[project]
+name = "wandcontrol"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "textual-dev>=1.8.0",
+    "textual>=8.2.8",
+    "wandpy",
+    "govee-python>=1.0.2",
+    "pygame>=2.6.1",
+    "matplotlib>=3.11.2",
+    "qdollar>=0.0.2",
+]
+
+[tool.uv.sources]
+wandpy = { git = "https://github.com/prototux/wandpy.git" }
+
+[tool.ty.environment]
+extra-paths = ["./src"]
