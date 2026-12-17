@@ -1,3 +1,5 @@
+Run with `uv run src/main.py`
+
 # TODO
 
 - Add continuous control mode for gestures, like color changing
